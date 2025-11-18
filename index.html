@@ -5,6 +5,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ella's Portfolio</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="./images/ella14.png" />
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
@@ -12,21 +16,22 @@
 <body class="bg-gray-50 text-gray-800 font-[Poppins]">
 
     <!-- NAVBAR -->
-    <nav class="flex justify-center gap-10 py-6 text-sm font-medium tracking-wide">
+    <nav class="flex flex-wrap justify-center gap-6 md:gap-10 py-6 text-sm font-medium tracking-wide">
         <a href="./index.html" class="hover:text-pink-500">HOME</a>
         <a href="./projects.html" class="hover:text-pink-500">PROJECTS</a>
         <a href="./about.html" class="hover:text-pink-500">ABOUT</a>
     </nav>
 
     <!-- HERO SECTION -->
-    <section id="home" class="grid md:grid-cols-2 bg-[#f6f6f6] items-center px-8 md:px-20 py-16 gap-10">
+    <section id="home" class="grid md:grid-cols-2 bg-[#f6f6f6] items-center px-6 sm:px-10 md:px-20 py-12 sm:py-16 gap-10">
+
         <div>
-            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold leading-tight">
                 Hello<br>I'm Emmanuella Cecilia Aidoo
             </h1>
 
             <a href="./CV EMMANUELLA CECILIA AIDOO ADMIN ASSISTANT.pdf" download
-                class="inline-block mt-6 bg-pink-300 hover:bg-pink-400 transition px-6 py-3 rounded-md font-medium">
+                class="inline-block mt-6 bg-pink-300 hover:bg-pink-400 transition px-5 sm:px-6 py-3 rounded-md font-medium text-sm sm:text-base">
                 DOWNLOAD CV
             </a>
 
@@ -36,54 +41,48 @@
                     <i class="fab fa-linkedin"></i>
                 </a>
 
-                <a href="https://www.instagram.com/ellaa.aidoo?igsh=OWZoMmY3NjN6dnhl&utm_source=qr" target="_blank"
-                    class="hover:text-pink-500">
+                <a href="https://www.instagram.com/ellaa.aidoo" target="_blank" class="hover:text-pink-500">
                     <i class="fab fa-instagram"></i>
                 </a>
 
-                <a href="https://x.com/ella_aidoo?s=21&t=Hp7JB3tI_UimPEk5yacVLA" target="_blank"
-                    class="hover:text-pink-500">
+                <a href="https://x.com/ella_aidoo" target="_blank" class="hover:text-pink-500">
                     <i class="fab fa-twitter"></i>
                 </a>
             </div>
         </div>
 
-        <div>
-            <img src="/images/ella5.jpg" alt="Her Photo" class="rounded-xl w-full h-70 object-cover shadow-lg" />
+        <div class="flex justify-center">
+            <img src="/images/ella5.jpg" alt="Her Photo"
+                class="rounded-xl w-full max-w-sm sm:max-w-md object-cover shadow-lg" />
         </div>
     </section>
 
     <!-- WORK HISTORY SECTION -->
-    <section id="work" class="px-8 md:px-20 py-16">
-        <h2 class="text-3xl font-semibold mb-14">Work History</h2>
+    <section id="work" class="px-6 sm:px-10 md:px-20 py-12 sm:py-16">
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-10">Work History</h2>
 
         <div class="space-y-12">
+
             <!-- ITEM 1 -->
-            <div class="md:flex md:items-start md:justify-between">
+            <div class="md:flex md:items-start md:justify-between space-y-4 md:space-y-0">
                 <!-- LEFT -->
                 <div>
-                    <h3 class="text-xl font-semibold">MPower Ventures AG – Switzerland</h3>
+                    <h3 class="text-lg sm:text-xl font-semibold">MPower Ventures AG – Switzerland</h3>
                     <p class="text-gray-400 text-xs mt-1 tracking-wide">October 2023 - November 2025</p>
                 </div>
 
                 <!-- RIGHT -->
-                <div class="md:w-2/3 mt-4 md:mt-0">
-                    <p class="text-gray-600">
-                        ● Streamline the organization of financial documents and reports on the company’s google drive
-                        and
-                        reducing retrieval time, and
+                <div class="md:w-2/3">
+                    <p class="text-gray-600 mb-2">
+                        ● Streamlined the organization of financial documents and reports on the company’s Google Drive,
                         enhancing operational efficiency.
                     </p>
-                    <p class="text-gray-600">
-                        ● Create visualized reports utilizing Microsoft PowerBI, highlighting relevant trends relating
-                        to business development which
-                        improved presentations and decision making.
+                    <p class="text-gray-600 mb-2">
+                        ● Created visual reports using Microsoft PowerBI, improving presentations and decision-making.
                     </p>
                     <p class="text-gray-600">
-                        ● Optimised training processes by recording all sessions and archiving them on the company
-                        drive,
-                        reducing repeated training
-                        requests and improving onboarding efficiency by 30%.
+                        ● Optimised training processes by archiving session recordings, improving onboarding efficiency
+                        by 30%.
                     </p>
 
                     <div class="flex gap-3 mt-3 flex-wrap">
@@ -93,37 +92,40 @@
                     </div>
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- EDUCATION SECTION -->
-    <section id="education" class="px-8 md:px-20 py-10">
-        <h2 class="text-3xl font-semibold mb-14">Education</h2>
+    <section id="education" class="px-6 sm:px-10 md:px-20 py-10">
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-10">Education</h2>
 
         <div class="space-y-12">
+
             <!-- ITEM 1 -->
-            <div class="md:flex md:items-start md:justify-between">
+            <div class="md:flex md:items-start md:justify-between space-y-4 md:space-y-0">
                 <div>
-                    <h3 class="text-xl font-semibold">University of Ghana</h3>
+                    <h3 class="text-lg sm:text-xl font-semibold">University of Ghana</h3>
                     <p class="text-gray-400 text-xs mt-1 tracking-wide">August 2023</p>
                 </div>
 
-                <div class="md:w-2/3 mt-2 md:mt-0">
+                <div class="md:w-2/3">
                     <p class="text-gray-600">BSc Administration – Accounting</p>
                 </div>
             </div>
 
             <!-- ITEM 2 -->
-            <div class="md:flex md:items-start md:justify-between">
+            <div class="md:flex md:items-start md:justify-between space-y-4 md:space-y-0">
                 <div>
-                    <h3 class="text-xl font-semibold">Quantic School of Business and Technology</h3>
+                    <h3 class="text-lg sm:text-xl font-semibold">Quantic School of Business and Technology</h3>
                     <p class="text-gray-400 text-xs mt-1 tracking-wide">Present</p>
                 </div>
 
-                <div class="md:w-2/3 mt-2 md:mt-0">
+                <div class="md:w-2/3">
                     <p class="text-gray-600">Master of Science in Business Analytics</p>
                 </div>
             </div>
+
         </div>
     </section>
 
